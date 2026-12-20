@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+
+# Build output
+Debug/
+Release/
+
+# Logs
+*.log
+
+# Local database
+*.db
+*.db-shm
+*.db-wal
+
+# User settings
+appsettings.Local.json
