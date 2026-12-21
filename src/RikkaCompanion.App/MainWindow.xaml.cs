@@ -8,8 +8,9 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using RikkaCompanion.App.Interaction;
 
-namespace RikkaCompanion
+namespace RikkaCompanion.App
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml
@@ -19,6 +20,16 @@ namespace RikkaCompanion
         public MainWindow()
         {
             InitializeComponent();
+            _interactionController = new WindowInteractionController(this);
+
+            _menuController = new WindowMenuController(this);
         }
+
+        private readonly WindowInteractionController _interactionController;
+        private readonly WindowMenuController _menuController;
+
+
     }
+        
+    
 }

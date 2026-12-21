@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="RikkaCompanion/RikkaCompanion.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/RikkaCompanion.App/RikkaCompanion.App.csproj" />
+  </Folder>
 </Solution>
