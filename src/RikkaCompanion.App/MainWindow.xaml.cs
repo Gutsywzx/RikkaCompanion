@@ -9,6 +9,8 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using RikkaCompanion.App.Interaction;
+using RikkaCompanion.App.Services;
+using Forms=System.Windows.Forms;
 
 namespace RikkaCompanion.App
 {
@@ -23,10 +25,15 @@ namespace RikkaCompanion.App
             _interactionController = new WindowInteractionController(this);
 
             _menuController = new WindowMenuController(this);
+
+            _trayIconController = new TrayIconController(this);
+
         }
 
         private readonly WindowInteractionController _interactionController;
         private readonly WindowMenuController _menuController;
+
+        private readonly TrayIconController _trayIconController;
 
 
     }
